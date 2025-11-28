@@ -1,0 +1,137 @@
+:root {
+  --Mobile_width: 375px;
+  --Desktop_width: 1440px;
+  --color: hsl(158, 36%, 37%);
+  --color: hsl(158, 42%, 18%);
+  --color: hsl(212, 21%, 14%);
+  --color: hsl(228, 12%, 48%);
+  --color: hsl(30, 38%, 92%);
+  --color: hsl(0, 0%, 100%);
+}
+
+.montserrat-500 {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  color: hsl(158, 36%, 37%);
+}
+
+.montserrat-700 {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  color: hsl(158, 42%, 18%);
+}
+
+.fraunces-700 {
+  font-family: "Fraunces", serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  color: hsl(158, 42%, 18%);
+  font-variation-settings: "SOFT" 0, "WONK" 0;
+}
+
+body {
+  background-color: hsl(30, 38%, 92%);
+  width: 375px;
+  margin: auto;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+}
+
+.tarjeta {
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  background-color: hsl(0, 0%, 100%);
+  padding: 25px;
+  margin-top:-15px;
+
+}
+
+ .imagen1 {
+  width: 375px;
+  height: 375px;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+} 
+
+
+
+.p1 {
+  margin-top: -10px;
+  color: hsl(228, 12%, 48%);
+}
+
+.p2 {
+  color: hsl(212, 21%, 14%);
+}
+
+.p3 {
+  margin-bottom: -5px;
+  line-height: 1.6;
+  color: hsl(228, 12%, 48%);
+}
+
+.p4 {
+  display: inline-block;
+  color: hsl(158, 36%, 37%);
+}
+
+.p5 {
+  vertical-align: top;
+  display: inline-block;
+  text-decoration-line: line-through;
+  color: hsl(228, 12%, 48%);
+}
+
+.boton {
+  display: block;
+  margin: auto;
+  background-color: hsl(158, 36%, 37%);
+  color: white;
+  border: none;
+  width: 300px;
+  height: 50px;
+  border-radius: 10px;
+  text-align: center;
+  text-decoration: none;
+}
+
+.boton:hover {
+  background-color: hsl(158, 42%, 18%);
+}
+
+@media (min-width: 1000px) {
+
+main{
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 30px;
+}
+.tarjeta {
+  border-bottom-right-radius: 20px;
+  border-top-right-radius: 20px;  
+  background-color: hsl(0, 0%, 100%);
+  height: 473px;
+  margin-top: 2px;
+
+
+}
+
+ .imagen1 {
+  height: 520px;
+  border-bottom-right-radius: 10px;
+  border-top-right-radius: 10px;
+} 
+
+
+
+
+
+}

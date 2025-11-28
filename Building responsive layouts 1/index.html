@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+  <link rel="stylesheet" href="./CSS/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap"
+    rel="stylesheet">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+
+</head>
+
+<body>
+  <main>
+     <!-- <img class="imagen1" src="images/image-product-mobile.jpg" alt="">
+    <img class="imagen2" src="images/image-product-desktop.jpg" alt=""> -->
+
+    <!-- <picture>
+      <img class="imagen1"  src="images/image-product-mobile.jpg">
+      <source alt="imagen1" srcset="images/image-product-mobile.jpg"> 
+      <source alt="imagen2" srcset="images/image-product-desktop.jpg" media="(max-width: 1000px)">
+    </picture> -->
+
+     <picture>
+       <source class="imagen1" srcset="./images/image-product-desktop.jpg" media="(min-width:1000px)"> 
+       <img class="imagen1" src="images/image-product-mobile.jpg" alt="">
+    </picture>
+
+
+
+    <div class="tarjeta">
+      <p class="p1 montserrat-500">P E R F U M E</p>
+      <h1 class="p2 fraunces-700 ">Gabrielle Essence Eau De Parfum</h1>
+      <p class="p3 montserrat-500"> A floral, solar and voluptuous interpretation composed by Olivier Polge,
+        Perfumer-Creator for the House of CHANEL.</p>
+
+      <h1 class="p4 fraunces-700">$149.99</h1>
+      <h5 class="p5 montserrat-500">$169.99</h5>
+      <button class="boton montserrat-700"><img src="images/icon-cart.svg" alt=""> Add to Cart</button>
+    </div>
+
+  </main>
+</body>
+
+</html>

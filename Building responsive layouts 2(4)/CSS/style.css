@@ -1,0 +1,164 @@
+:root {
+  --Mobile_width: 375px;
+  --Desktop_width: 144 0px;
+  --Red: hsl(0, 78%, 62%);
+  --Cyan: hsl(180, 62%, 55%);
+  --Orange: hsl(34, 97%, 64%);
+  --Blue: hsl(212, 86%, 64%);
+  --VeryDarkBlue: hsl(234, 12%, 34%);
+  --GrayishBlue: hsl(229, 6%, 66%);
+  --VeryLightGray: hsl(0, 0%, 98%);
+}
+
+.poppins-200 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+}
+
+.poppins-400 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.poppins-600 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+body {
+  font-size: 15px;
+  background-color: white;
+  width: 375px;
+  margin: auto;
+}
+
+header {
+  width: 375px;
+  margin: auto;
+  margin-top: 0px;
+}
+
+.titulo1 {
+  color: hsl(234, 12%, 34%);
+}
+
+.titulo2 {
+  margin-top: -24px;
+  color: hsl(234, 12%, 34%);
+}
+
+.subtitulo {
+  margin-bottom: 20px;
+}
+
+p {
+  color: hsl(234, 12%, 34%);
+  font-size: 15px;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+}
+
+h2 {
+  color: hsl(234, 12%, 34%);
+}
+
+.tarjeta1 {
+  color: hsl(180, 62%, 55%);
+  border-top: solid 10px hsl(180, 62%, 55%);
+  border-radius: 10px;
+  margin-bottom: 40px;
+  box-shadow: 0px 10px hsl(229, 6%, 66%);
+  padding: 2px;
+}
+
+.tarjeta2 {
+  color: hsl(0, 78%, 62%);
+  border-top: solid 10px hsl(0, 78%, 62%);
+  border-radius: 10px;
+  margin-bottom: 40px;
+  box-shadow: 0px 10px hsl(229, 6%, 66%);
+  padding: 30px;
+}
+
+.tarjeta3 {
+  color: hsl(34, 97%, 64%);
+  border-top: solid 10px hsl(34, 97%, 64%);
+  border-radius: 10px;
+  margin-bottom: 40px;
+  box-shadow: 0px 10px hsl(229, 6%, 66%);
+  padding: 30px;
+}
+
+.tarjeta4 {
+  color: hsl(212, 86%, 64%);
+  border-top: solid 10px hsl(212, 86%, 64%);
+  border-radius: 10px;
+  box-shadow: 0px 10px hsl(229, 6%, 66%);
+  padding: 2px;
+}
+
+.imagenes {
+  float: right;
+  margin-right: 10px;
+  margin-bottom: 9px;
+}
+
+.imagenes2-3 {
+  margin-right: 200px;
+}
+
+@media (min-width: 1440px) {
+  body {
+    width: 1400px;
+  }
+
+  main {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    width: 1200px;
+    margin: auto;
+  }
+
+  .tarjeta3{
+    display: block;
+    margin-top: 120px;
+    width:330px;
+  }
+
+  .tarjeta1{
+    display: block;
+    margin-top: 120px;
+    width:330px;
+    height: 280px;
+    margin-right: 20px;
+  }
+
+  .tarjeta2{
+      display: block;
+      width:330px;
+      height:220px;
+
+  }
+
+  .tarjeta4{
+    display: block;
+    margin-top: 120px;
+    width:330px;
+    height: 280px;
+    margin-left: 20px;
+    
+
+  }
+
+  
+
+
+
+
+}
